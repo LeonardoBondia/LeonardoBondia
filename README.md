@@ -7,9 +7,22 @@
 </p>
 
 <p align="center">
+  <!-- Dados / BI -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />
+  
+  <a href="SEU_LINK_POWERBI_AQUI" target="_blank">
+    <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="40" />
+  </a>
+
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" />
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="40" />
+
+  <!-- Ferramentas -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" />
+
+  <!-- Base Web -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" />
 </p>
 
 ---
@@ -31,6 +44,7 @@ Atualmente desenvolvendo projetos práticos envolvendo:
 
 - 🐍 Python (Pandas, Matplotlib, Seaborn)
 - 🗄️ MySQL
+- 📊 Power BI
 - 🐧 Ubuntu Linux
 - 🔧 Git & GitHub
 - 💻 VS Code
